@@ -1,0 +1,27 @@
+{
+  "components" : [ {
+    "id" : 0,
+    "vertices" : [ 3, 2, 1 ],
+    "size" : 3
+  }, {
+    "id" : 1,
+    "vertices" : [ 0 ],
+    "size" : 1
+  }, {
+    "id" : 2,
+    "vertices" : [ 7 ],
+    "size" : 1
+  }, {
+    "id" : 3,
+    "vertices" : [ 6 ],
+    "size" : 1
+  }, {
+    "id" : 4,
+    "vertices" : [ 5 ],
+    "size" : 1
+  }, {
+    "id" : 5,
+    "vertices" : [ 4 ],
+    "size" : 1
+  } ]
+}
