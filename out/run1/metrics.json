@@ -1,13 +1,13 @@
 {
-  "timesNs" : {
-    "SCC" : 932125,
-    "CONDENSATION" : 90959,
-    "TOPO" : 92375
-  },
   "counters" : {
-    "queuePop" : 6,
-    "dfsCalls" : 8,
-    "queuePush" : 6,
-    "dfsEdges" : 7
+    "queuePop" : 33,
+    "dfsCalls" : 50,
+    "queuePush" : 33,
+    "dfsEdges" : 80
+  },
+  "timesNs" : {
+    "SCC" : 2848000,
+    "CONDENSATION" : 1286000,
+    "TOPO" : 1428900
   }
 }

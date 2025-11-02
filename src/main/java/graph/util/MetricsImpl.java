@@ -14,6 +14,8 @@ public class MetricsImpl implements Metrics {
     @Override public void incDfsEdge()  { inc("dfsEdges"); }
     @Override public void incQueuePush(){ inc("queuePush"); }
     @Override public void incQueuePop() { inc("queuePop"); }
+    @Override public void incRelaxations() { inc("relaxations");
+    }
 
     @Override public void timeStart(String phase) { tStart.put(phase, System.nanoTime()); }
 

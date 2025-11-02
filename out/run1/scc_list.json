@@ -1,27 +1,135 @@
 {
   "components" : [ {
     "id" : 0,
-    "vertices" : [ 3, 2, 1 ],
-    "size" : 3
+    "vertices" : [ 44 ],
+    "size" : 1
   }, {
     "id" : 1,
-    "vertices" : [ 0 ],
+    "vertices" : [ 45 ],
     "size" : 1
   }, {
     "id" : 2,
-    "vertices" : [ 7 ],
+    "vertices" : [ 31 ],
     "size" : 1
   }, {
     "id" : 3,
-    "vertices" : [ 6 ],
+    "vertices" : [ 28 ],
     "size" : 1
   }, {
     "id" : 4,
-    "vertices" : [ 5 ],
+    "vertices" : [ 13 ],
     "size" : 1
   }, {
     "id" : 5,
+    "vertices" : [ 24 ],
+    "size" : 1
+  }, {
+    "id" : 6,
+    "vertices" : [ 12 ],
+    "size" : 1
+  }, {
+    "id" : 7,
+    "vertices" : [ 7 ],
+    "size" : 1
+  }, {
+    "id" : 8,
+    "vertices" : [ 8 ],
+    "size" : 1
+  }, {
+    "id" : 9,
+    "vertices" : [ 18 ],
+    "size" : 1
+  }, {
+    "id" : 10,
+    "vertices" : [ 37 ],
+    "size" : 1
+  }, {
+    "id" : 11,
+    "vertices" : [ 39 ],
+    "size" : 1
+  }, {
+    "id" : 12,
+    "vertices" : [ 48 ],
+    "size" : 1
+  }, {
+    "id" : 13,
+    "vertices" : [ 33 ],
+    "size" : 1
+  }, {
+    "id" : 14,
+    "vertices" : [ 17 ],
+    "size" : 1
+  }, {
+    "id" : 15,
+    "vertices" : [ 22 ],
+    "size" : 1
+  }, {
+    "id" : 16,
+    "vertices" : [ 38, 11, 40, 10, 29, 1, 34, 6, 19, 16, 46, 49, 30, 3, 47, 21, 5, 0 ],
+    "size" : 18
+  }, {
+    "id" : 17,
+    "vertices" : [ 2 ],
+    "size" : 1
+  }, {
+    "id" : 18,
     "vertices" : [ 4 ],
+    "size" : 1
+  }, {
+    "id" : 19,
+    "vertices" : [ 41 ],
+    "size" : 1
+  }, {
+    "id" : 20,
+    "vertices" : [ 32 ],
+    "size" : 1
+  }, {
+    "id" : 21,
+    "vertices" : [ 35 ],
+    "size" : 1
+  }, {
+    "id" : 22,
+    "vertices" : [ 9 ],
+    "size" : 1
+  }, {
+    "id" : 23,
+    "vertices" : [ 14 ],
+    "size" : 1
+  }, {
+    "id" : 24,
+    "vertices" : [ 15 ],
+    "size" : 1
+  }, {
+    "id" : 25,
+    "vertices" : [ 20 ],
+    "size" : 1
+  }, {
+    "id" : 26,
+    "vertices" : [ 23 ],
+    "size" : 1
+  }, {
+    "id" : 27,
+    "vertices" : [ 25 ],
+    "size" : 1
+  }, {
+    "id" : 28,
+    "vertices" : [ 26 ],
+    "size" : 1
+  }, {
+    "id" : 29,
+    "vertices" : [ 27 ],
+    "size" : 1
+  }, {
+    "id" : 30,
+    "vertices" : [ 36 ],
+    "size" : 1
+  }, {
+    "id" : 31,
+    "vertices" : [ 42 ],
+    "size" : 1
+  }, {
+    "id" : 32,
+    "vertices" : [ 43 ],
     "size" : 1
   } ]
 }

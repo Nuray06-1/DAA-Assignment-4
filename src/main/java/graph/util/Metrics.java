@@ -7,6 +7,7 @@ public interface Metrics {
     void incDfsEdge();
     void incQueuePush();
     void incQueuePop();
+    void incRelaxations();
 
     void timeStart(String phase);
     void timeEnd(String phase);
